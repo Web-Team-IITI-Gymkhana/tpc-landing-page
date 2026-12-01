@@ -965,10 +965,10 @@
         "img": "/data/faculty/7.jpg"
       },
       {
-        "name": "Dr. Onkar Sharad Game",
-        "designation": "Assistant Professor",
-        "email": "ogame@iiti.ac.in",
-        "phone": "+91-731-660-3183",
+        "name": "Dr. Manavendra N Mahato",
+        "designation": "Assosciate Professor",
+        "email": "manav@iiti.ac.in",
+        "phone": "+91-731-660-3201",
         "office": "Room 413, POD: 1A, IIT Indore Campus, Khandwa Rd, Simrol, Indore-453552",
         "department": "PHYSICS",
         "img": "/data/faculty/8.jpg"
@@ -1378,6 +1378,16 @@
         "image": "/data/people/staff/Mr. Pushpak Kumar Pemma.jpg"
       },
       {
+        "name": "Ms. Rakshika Somrajan",
+        "position": "Placement Executive",
+        "department": "Career Advancement and Mentoring Centre , IIT Indore",
+        "email": "apo@iiti.ac.in",
+        "phone": "0731-660",
+        "extension": "3431",
+        "mobile": "+91-8964870444",
+        "image": "/data/people/staff/Ms. Rakshika Somrajan.jpg"
+      },
+      {
         "name": "Ms. Preeti Sharma",
         "position": "Jr. Tech. Superintendent",
         "department": "Career Advancement and Mentoring Centre , IIT Indore",
@@ -1460,7 +1470,7 @@
     },
     {
       "name": "Ashu Newatia",
-      "image": "/data/developers/ashunewatia.jpeg",
+      "image": "/data/developers/ashunewatia.png",
       "linkedin": "https://www.linkedin.com/in/ashunewatia23/",
       "github": "https://github.com/AshuNewatia",
       "email": "govind06092007@gmail.com"
