@@ -1,7 +1,7 @@
 .cardContainer {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-  gap: 5rem;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 3rem;
   padding: 0;
   margin: 0;
   place-items: center;
@@ -9,13 +9,12 @@
 .card {
   perspective: 150rem;
   position: relative;
-  height: 500px;
-  width: 375px;
+  height: 450px;
+  width: 300px;
   box-shadow: none;
   background: none;
   border-radius: 20px;
-  position: relative;
-
+  padding: 0;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -23,17 +22,15 @@
 }
 
 .cardside {
-  height: 500px;
+  height: 100%;
+  width: 100%;
   border-radius: 15px;
   transition: all 0.8s ease;
   backface-visibility: hidden;
   position: absolute;
   top: 0;
   left: 0;
-  width: 375px;
   background-color: white;
-
-  border-radius: 20px;
   text-align: center;
 }
 
@@ -98,8 +95,10 @@
 @media screen and (max-width: 1185px) {
   .cardContainer {
     grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
   }
 }
+
 @media screen and (max-width: 800px) {
   .cardContainer {
     grid-template-columns: repeat(1, 1fr);

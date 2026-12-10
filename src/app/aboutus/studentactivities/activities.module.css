@@ -2,10 +2,12 @@
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 20px;
-  padding: 0;
+
   margin: 0;
   place-items: center;
-
+  padding-top:0;
+  padding-bottom: 5rem;
+  padding-left: 5rem;
   font-family: "Poppins", sans-serif;
 }
 
@@ -19,7 +21,7 @@
   background: none;
   border-radius: 5px 100px 20px 40px;
   position: relative;
-
+  
   display: flex;
   justify-content: center;
   align-items: center;

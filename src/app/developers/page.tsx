@@ -14,15 +14,16 @@ export default async function Page() {
       {data.map((value, index) => (
         <div
           key={index}
-          className="relative shadow-lg w-[400px] rounded-xl overflow-clip  h-[500px] flex-col justify-between mx-auto "
+          className="relative shadow-lg w-[400px] rounded-xl overflow-clip  h-[500px] flex-col justify-between mx-auto pt-[40px]  "
         >
-          <div className="overflow-clip">
+          <div className="overflow-clip ">
             <Image
               src={value.image}
               blurDataURL={value.image}
               alt="Profile Pic"
               width={500}
               height={500}
+               className="w-full h-full object-cover"
             />
           </div>
           <div className=" flex justify-between p-4 items-center bg-white absolute bottom-0 z-10 w-full">

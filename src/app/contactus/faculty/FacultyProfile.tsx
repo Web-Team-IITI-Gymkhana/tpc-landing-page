@@ -11,9 +11,9 @@ export default async function FacultyProfile() {
         <div key={index} className={styles.card}>
           {/* Front Side */}
           <div className={`${styles.cardside} ${styles.front} pt-14 overflow-clip relative flex items-center gap-7 flex-col`}>
-            <div className="absolute w-[600px] h-[150px] top-0 -rotate-[18deg] translate-y-[-50%] bg-sky-700"></div>
-            <div className="absolute w-[600px] h-[155px] top-0 -rotate-[18deg] bg-sky-600"></div>
-            <div className="absolute w-[600px] h-[50px] top-0 -rotate-[18deg] translate-y-[335%] bg-sky-700"></div>
+            <div className="absolute w-[500px] h-[120px] top-0 -rotate-[18deg] translate-y-[-50%] bg-sky-700 pl-8"></div>
+            <div className="absolute w-[500px] h-[120px] top-0 -rotate-[18deg] bg-sky-600 pl-4"></div>
+            <div className="absolute w-[500px] h-[120px] top-0 -rotate-[18deg] translate-y-[335%] bg-sky-700 pl-4"></div>
 
             <div className="rounded-md w-[180px] h-[200px] relative z-10">
               <div className='content-[""] w-full h-full absolute -z-10 rounded-md bg-[#f2f1f1] rotate-2 flex'></div>

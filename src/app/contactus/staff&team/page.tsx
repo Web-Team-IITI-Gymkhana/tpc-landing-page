@@ -10,10 +10,10 @@ export default async function StaffTeam() {
   const { staff: data } = await getLandingPageConfig();
   return (
     <div className="flex flex-col gap-[35px]">
-      <div className="questitle">CAMC staff</div>
+      <div className="questitle pt-8 pb-3">CAMC staff</div>
       <ContactCard info={data} />
       <div className="questitle">placement team</div>
-      <div className="header3">undergraduate</div>
+      <div className="header3" style={{ textAlign: "center" }}>undergraduate</div>
 
       <Button color="danger" variant="light" size="lg">
         <div className={`para my-3 text-wrap`}>
@@ -99,7 +99,7 @@ export default async function StaffTeam() {
           <FacultyProfile key={index} {...member} />
         ))}
       </div>
-      <div className="header3">postgraduate</div>
+      <div className="header3" style={{ textAlign: "center" }}>postgraduate</div>
       <div className={styles.cardContainer}>
         {data.teampg.map((item: any, index: number) => (
           <FacultyProfile2 key={index} {...item} />

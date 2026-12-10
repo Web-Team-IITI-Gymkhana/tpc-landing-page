@@ -49,7 +49,7 @@ const Demographics = ({ departmentData }: LandingPageConfig["demographics"]) => 
 
   return (
     <div className="p-4">
-      <div className="header1">Demographics</div>
+      <div className="header1 text-center pt-1 pb-3">Demographics</div>
 
       {isColumn && (
         <div className="flex bg-sky-600 text-white w-full">
