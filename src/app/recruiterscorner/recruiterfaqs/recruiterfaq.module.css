@@ -1,5 +1,9 @@
 .wrapper {
   width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 24px;
+  box-sizing: border-box;
   height: auto;
   background-color: transparent;
   display: flex;
@@ -7,16 +11,15 @@
   position: relative;
   justify-content: center;
 }
-
 .title {
   display: flex;
   flex-direction: row;
   align-items: baseline;
-  margin: 10px;
+  margin: 10px 0;
   width: 100%;
   justify-content: flex-start;
+  box-sizing: border-box;
 }
-
 .F {
   font-size: 3rem;
   text-transform: capitalize;
@@ -31,13 +34,27 @@
 
 .F:hover {
 }
+.header2{
+  font-size: 2rem;
+  text-transform: capitalize;
+  font-weight: bold;
+  background: linear-gradient(to right, #115398, #0488d3);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  /* color: #0488D3; */
+  padding-left:0rem;
+  padding-bottom:0%;
+  padding-top:15px;
 
+  transition: 0.3s ease;
+}
 .student {
   text-transform: uppercase;
   padding-inline: 20px;
   /* background: linear-gradient(to left , #0488D3, #115398);
     -webkit-background-clip: text;
   -webkit-text-fill-color: transparent; */
+  padding-left:0.05rem;
   color: #0488d3;
   font-size: 1rem;
   font-weight: bold;
@@ -50,9 +67,10 @@
   background: linear-gradient(to right, #115398, #0488d3);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
+  padding-left:4rem;
 
   margin-top: 2rem;
-  width: 100%;
+  /* width: 100%; */
   display: flex;
   justify-content: center;
   transition: 0.3s ease;
@@ -60,15 +78,18 @@
 
 .questitle:hover {
   filter: brightness(150%);
+  background-color: #0488d3;
 }
 
 .starter {
   max-width: 60%;
-  padding-inline: 30px;
+  padding-inline: 0px;
   text-align: justify;
   /* border-left: 2px solid #0487d37f;
     border-right: 2px solid #0487d37f; */
-  margin: 10px;
+  display:block;
+  padding-top:0px;
+  margin: 0px;
   letter-spacing: 0.1rem;
   line-height: 2rem;
 }
@@ -78,6 +99,7 @@
   display: flex;
   justify-content: center;
   align-items: center;
+  padding:0;
 }
 
 .finisher {

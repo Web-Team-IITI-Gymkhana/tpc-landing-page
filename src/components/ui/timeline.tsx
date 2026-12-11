@@ -41,7 +41,7 @@ export const Timeline = ({ data }: { data: TimelineEntry[] }) => {
   return (
     <div className="w-full font-sans" ref={containerRef}>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <h2 className="header2 mb-16">Placement Process</h2>
+        <h2 className="header2 mb-16 text-center pt-6 pb-1">Placement Process</h2>
 
         <div className="relative">
           <motion.div

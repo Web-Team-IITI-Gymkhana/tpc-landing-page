@@ -47,7 +47,7 @@ export default function CourseDetails({ courseData, tabNames, website }: Landing
               color="primary"
               variant="flat"
               radius="full"
-              className="bg-gradient-to-tr from-sky-500 to-blue-500 text-white shadow-lg text-[1.5rem] h-[4rem] uppercase font-bold"
+              className="bg-gradient-to-tr from-sky-500 to-blue-500 text-white shadow-md text-[1.125rem] h-[3.25rem] px-7 uppercase font-bold rounded-full"
             >
               VIEW MORE <LaunchIcon/>
             </Button>

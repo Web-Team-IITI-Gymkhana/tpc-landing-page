@@ -41,6 +41,23 @@ bundled snapshot and retries Django on a later request. The snapshot is also
 used when the Django URL is unset. Its initial content matches the agents
 app's `landing_config/migrations/initial_content.json`.
 
+### Gymkhana club images
+
+Club image URLs in `src/lib/landing-page-config.snapshot.json` must match the
+asset filenames under `public/` (including the file extension). This fixes two
+references that previously used extensions not present in the assets:
+
+| Club | Configured image URL | Asset |
+| --- | --- | --- |
+| Mystic Hues | `/data/Gymkhana/Cultural/Mystichues.jpg` | `public/data/Gymkhana/Cultural/Mystichues.jpg` |
+| Athletics Club | `/data/Gymkhana/Sports/athletics.webp` | `public/data/Gymkhana/Sports/athletics.webp` |
+
+If either image is still missing after deployment, check the corresponding
+club entry in Django's **Landing page config** as well. When
+`LANDING_CONFIG_DJANGO_URL` is set, the live Django config can take precedence
+over the bundled snapshot; successful responses may remain cached for up to
+five minutes.
+
 ## Learn More
 
 To learn more about Next.js, take a look at the following resources:

@@ -12,8 +12,8 @@ export default async function RecruiterFAQS() {
   return (
     <div className={styles.wrapper}>
       <div className={styles.title}>
-        <div className="header2">
-          Frequently Asked Questions{" "}
+        <div className={styles.header2}>
+           Frequently Asked Questions{" "}
           <span className={styles.student}>By Recruiters</span>{" "}
         </div>
       </div>
@@ -25,7 +25,7 @@ export default async function RecruiterFAQS() {
               color="primary"
               variant="flat"
               radius="full"
-              className="bg-gradient-to-tr from-sky-500 to-blue-500 text-white shadow-lg text-[1.5rem] h-[5rem] uppercase font-bold"
+              className="bg-gradient-to-tr from-sky-500 to-blue-500 text-white shadow-lg text-[1.5rem] h-[5rem] p-4 uppercase font-bold"
             >
               Placement Brochure
             </Button>

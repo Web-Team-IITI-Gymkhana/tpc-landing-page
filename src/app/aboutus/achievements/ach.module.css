@@ -24,7 +24,9 @@
   -webkit-text-fill-color: transparent;
   text-transform: uppercase;
   /* color: #0488D3; */
-  width: min-content;
+  /* width: min-content; */
+  text-align:center;
+  padding: 1rem;
   transition: 0.3s ease;
 }
 
